@@ -1,0 +1,1 @@
+& E:/ANACONDA3/envs/test_for_lesson/python.exe c:/Users/李汉霖/Desktop/code_claude/上传版本/main_training.py --mat_file "data/data_flat6_400~500.mat" --freq_start 0 --freq_end 201 --batch_size 512 --cache_dir "data_new"
